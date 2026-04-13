@@ -1,0 +1,52 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE/editor files
+.vscode/
+.idea/
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# C / C++ build artifacts
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+*.pch
+*.ipch
+Debug/
+Release/
+build/
+dist/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+h1
+FileCopy
+NPPS
+RR
+SJF
+FCFS
+multiproc
+multithread
+
+# Archived submissions and course handouts
+*.zip
+*.pdf
+*.doc
+*.docx
+
+# Screenshots and generated sample files
+*.png
+*.PNG
+source.txt
+destination.txt

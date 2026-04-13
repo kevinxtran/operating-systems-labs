@@ -1,0 +1,7 @@
+Lab 0B: Getting Started with Linux and C
+
+1- As the Linux OS and C programming language will be used to complete the lab assignments, 
+make sure you set up the environment (Linux OS and C compiler) 
+
+2- Write a hello world program in C, compile it and submit your work (source code and compiled code) 
+in the Canvas assignment in the lab 0B section. 

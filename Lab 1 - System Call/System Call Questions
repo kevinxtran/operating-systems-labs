@@ -1,0 +1,11 @@
+a. What system call or calls correspond to opening the source and destination files?
+	openat
+	
+b. What system call or calls correspond to reading the source file and writing the destination file?
+	read and write
+	
+c. What system call or calls correspond to closing the source and destination files?
+	close(3)=0
+	close(4)=0
+
+
